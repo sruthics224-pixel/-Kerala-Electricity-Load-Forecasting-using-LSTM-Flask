@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kerala Electricity Load Forecasting</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Kerala Load Forecasting</h1>
+
+    <form action="/forecast">
+        <button type="submit">Predict Next Hour Load</button>
+    </form>
+
+    {% if output %}
+        <h2>Predicted Load: {{ output }} MW</h2>
+    {% endif %}
+</div>
+
+</body>
+</html>
